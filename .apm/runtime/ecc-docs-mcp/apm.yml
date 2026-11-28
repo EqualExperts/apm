@@ -1,0 +1,14 @@
+name: ecc-docs-mcp
+version: 0.1.0
+description: Experimental Context7 MCP for public library documentation retrieval.
+author: Equal Experts APM maintainers
+targets: [claude, codex, copilot, cursor, gemini, antigravity, opencode]
+dependencies:
+  mcp:
+    - name: ecc-context7
+      registry: false
+      transport: stdio
+      command: npx
+      args:
+        - "-y"
+        - "@upstash/context7-mcp@4.7.3"

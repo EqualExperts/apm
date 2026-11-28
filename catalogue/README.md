@@ -9,3 +9,7 @@ The [SPDD Stack](stacks/spdd.md) combines five Structured Prompt-Driven Developm
 [Jira BDD Delivery](../.apm/skills/jira-bdd-delivery/SKILL.md) is a separate ticket-driven skill. It iterates through acceptance scenarios, implementation and verification to a review-ready PR or a recorded blocker. Automatic Jira event dispatch requires an external runner; installing the skill alone does not enable one.
 
 The [Jira BDD Delivery Stack](stacks/jira-bdd.md) includes that skill with testing, debugging, verification and [Parallel Stage Orchestration](../.apm/skills/parallel-stage-orchestration/SKILL.md). The SPDD Stack selects the same orchestration skill. Parent/child execution is conditional on actual platform capabilities and permissions, with sequential fallback.
+
+The [ECC Engineering Stack](stacks/ecc-engineering.md) groups 12 experimental ECC skills for design, review, testing, delivery and project handoffs.
+
+The [ECC Session Runtime](../.apm/runtime/ecc-session-runtime/README.md), [ECC Browser MCP](../.apm/runtime/ecc-browser-mcp/README.md) and [ECC Docs MCP](../.apm/runtime/ecc-docs-mcp/README.md) are separate opt-in packages for session handoffs, browser testing and public documentation lookup.
