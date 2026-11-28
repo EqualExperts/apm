@@ -250,6 +250,78 @@
       "description": "Opt-in Context7 MCP for public library documentation lookup.",
       "category": "Development",
       "source": "./.apm/runtime/ecc-docs-mcp"
+    },
+    {
+      "name": "ecc-agent-operations",
+      "description": "Experimental ECC adaptation. Define or review operating controls for a deployed agent when setting access boundaries, runtime limits, ownership or incident recovery.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-agent-operations"
+    },
+    {
+      "name": "ecc-agent-evaluation",
+      "description": "Experimental ECC adaptation. Design or review agent evaluations when changing a prompt, model, skill, tooling or permission boundary and comparing behaviour across versions.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-agent-evaluation"
+    },
+    {
+      "name": "ecc-llm-cost-controls",
+      "description": "Experimental ECC adaptation. Review an LLM pipeline when choosing model routes, retry budgets, cache policy or cost limits while preserving task quality.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-llm-cost-controls"
+    },
+    {
+      "name": "ecc-codebase-onboarding",
+      "description": "Experimental ECC adaptation. Map an unfamiliar repository when joining a project, investigating a new subsystem or locating its build, test and delivery entry points.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-codebase-onboarding"
+    },
+    {
+      "name": "ecc-docs-governance",
+      "description": "Experimental ECC adaptation. Reconcile project documentation when multiple sources describe the same decisions, ownership, current status or operating procedures.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-docs-governance"
+    },
+    {
+      "name": "ecc-delivery-evidence",
+      "description": "Experimental ECC adaptation. Review handoff or release evidence when a change has required checks, unresolved blockers or automated gates that need a clear disposition.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-delivery-evidence"
+    },
+    {
+      "name": "ecc-canary-watch",
+      "description": "Experimental ECC adaptation. Observe a software canary when checking known service signals during a rollout or verifying a fix against a stable control.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-canary-watch"
+    },
+    {
+      "name": "ecc-kubernetes-workload-review",
+      "description": "Experimental ECC adaptation. Review Kubernetes workload manifests or rendered templates when changing probes, resources, rollout behaviour or workload identity.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-kubernetes-workload-review"
+    },
+    {
+      "name": "ecc-performance-benchmarking",
+      "description": "Experimental ECC adaptation. Compare a performance change against a reproducible baseline when optimising throughput, latency, resource use or cost.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-performance-benchmarking"
+    },
+    {
+      "name": "ecc-data-throughput",
+      "description": "Experimental ECC adaptation. Diagnose lag or low throughput in a data pipeline when extraction, transfer, loading or transformation might be limiting freshness.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-data-throughput"
+    },
+    {
+      "name": "ecc-redis-workload-review",
+      "description": "Experimental ECC adaptation. Review Redis usage when changing caching, counters or streams and checking expiration, eviction, atomicity or recovery.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-redis-workload-review"
+    },
+    {
+      "name": "ecc-ml-promotion",
+      "description": "Experimental ECC adaptation. Plan or review a production ML model change when improving offline metrics, setting promotion gates or designing monitoring and rollback.",
+      "category": "Development",
+      "source": "./.apm/skills/ecc-ml-promotion"
     }
-  ]
+ ]
 }

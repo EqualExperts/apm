@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC Performance Benchmarking"
+  short_description: "Benchmark a bounded optimisation"
+  default_prompt: "Use $ecc-performance-benchmarking for the requested workflow and report the evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC Kubernetes Workload Review"
+  short_description: "Review Kubernetes workload changes"
+  default_prompt: "Use $ecc-kubernetes-workload-review for the requested workflow and report the evidence."

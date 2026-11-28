@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC Redis Workload Review"
+  short_description: "Review Redis data and failure modes"
+  default_prompt: "Use $ecc-redis-workload-review for the requested workflow and report the evidence."
