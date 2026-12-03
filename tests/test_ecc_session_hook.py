@@ -10,7 +10,7 @@ import unittest
 
 HOOK = (
     Path(__file__).resolve().parents[1]
-    / ".apm/runtime/ecc-session-runtime/scripts/session_start.py"
+    / ".apm/runtime/session-runtime/scripts/session_start.py"
 )
 HOOK_CONFIG = HOOK.parent.parent / ".apm/hooks/session-start.json"
 
@@ -94,7 +94,7 @@ class SessionStartHookTests(unittest.TestCase):
             (root / ".git").mkdir()
             (root / ".ecc").mkdir()
             (root / ".ecc/session.md").touch()
-            package = Path(".agents/hooks/ecc-session-runtime")
+            package = Path(".agents/hooks/session-runtime")
             deployed = root / package / "scripts/session_start.py"
             deployed.parent.mkdir(parents=True)
             shutil.copyfile(HOOK, deployed)

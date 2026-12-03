@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Evaluation"
+  short_description: "Design repeatable agent evaluations"
+  default_prompt: "Use $agent-evaluation for the requested workflow and report the evidence."

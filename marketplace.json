@@ -162,46 +162,46 @@
       "source": "./.apm/skills/spdd-sync"
     },
     {
-      "name": "ecc-api-design",
+      "name": "api-design",
       "description": "Experimental ECC adaptation for designing and reviewing REST API contracts.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-api-design"
+      "source": "./.apm/skills/api-design"
     },
     {
-      "name": "ecc-database-migrations",
+      "name": "database-migrations",
       "description": "Experimental ECC adaptation for staged database schema and data changes.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-database-migrations"
+      "source": "./.apm/skills/database-migrations"
     },
     {
-      "name": "ecc-architecture-decision-records",
+      "name": "architecture-decision-records",
       "description": "Experimental ECC adaptation. Capture or review an architecture decision record when a team chooses a durable technical direction, compares alternatives, or revisits a previous architectural decision.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-architecture-decision-records"
+      "source": "./.apm/skills/architecture-decision-records"
     },
     {
-      "name": "ecc-frontend-a11y",
+      "name": "frontend-a11y",
       "description": "Experimental ECC adaptation. Design or review accessible web components and flows when working on forms, dialogs, menus, keyboard navigation, focus, labels, or screen-reader announcements.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-frontend-a11y"
+      "source": "./.apm/skills/frontend-a11y"
     },
     {
-      "name": "ecc-docker-patterns",
+      "name": "docker-patterns",
       "description": "Experimental ECC adaptation. Design or review Dockerfiles and Compose configurations when changing container builds, local development services, image runtime configuration, ports, volumes, or service readiness.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-docker-patterns"
+      "source": "./.apm/skills/docker-patterns"
     },
     {
-      "name": "ecc-python-testing",
+      "name": "python-testing",
       "description": "Experimental ECC adaptation. Design or review pytest tests when covering a Python behaviour, parameterizing cases, building fixtures, checking exceptions, or isolating dependencies.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-python-testing"
+      "source": "./.apm/skills/python-testing"
     },
     {
-      "name": "ecc-session-runtime",
+      "name": "session-runtime",
       "description": "Opt-in build diagnostics, handoff prompts and a project session-start hook.",
       "category": "Development",
-      "source": "./.apm/runtime/ecc-session-runtime"
+      "source": "./.apm/runtime/session-runtime"
     },
     {
       "name": "ecc-browser-mcp",
@@ -210,40 +210,40 @@
       "source": "./.apm/runtime/ecc-browser-mcp"
     },
     {
-      "name": "ecc-handoff",
+      "name": "handoff",
       "description": "Experimental ECC adaptation. Save or resume explicitly selected work using a project-owned handoff when handing off a task, returning after an interruption, or continuing in another harness.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-handoff"
+      "source": "./.apm/skills/handoff"
     },
     {
-      "name": "ecc-deployment-patterns",
+      "name": "deployment-patterns",
       "description": "Experimental ECC adaptation. Plan or review a software rollout when choosing a release sequence, readiness checks, health thresholds, canaries, or rollback and recovery steps.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-deployment-patterns"
+      "source": "./.apm/skills/deployment-patterns"
     },
     {
-      "name": "ecc-e2e-testing",
+      "name": "e2e-testing",
       "description": "Experimental ECC adaptation. Design or review browser end-to-end tests when validating a critical user journey across the UI and service boundaries, stabilizing selectors, or diagnosing flaky tests.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-e2e-testing"
+      "source": "./.apm/skills/e2e-testing"
     },
     {
-      "name": "ecc-postgres-patterns",
+      "name": "postgres-patterns",
       "description": "Experimental ECC adaptation. Review PostgreSQL query behaviour, schema and indexing when diagnosing slow queries, evaluating a proposed index, or checking query and authorization assumptions.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-postgres-patterns"
+      "source": "./.apm/skills/postgres-patterns"
     },
     {
-      "name": "ecc-documentation-lookup",
+      "name": "documentation-lookup",
       "description": "Experimental ECC adaptation. Find and verify authoritative documentation when an API, configuration option or framework capability is version-dependent or unclear.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-documentation-lookup"
+      "source": "./.apm/skills/documentation-lookup"
     },
     {
-      "name": "ecc-change-review",
+      "name": "change-review",
       "description": "Experimental ECC adaptation. Review an existing change for correctness, regressions, data handling, authorization mistakes and missing verification before merge.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-change-review"
+      "source": "./.apm/skills/change-review"
     },
     {
       "name": "ecc-docs-mcp",
@@ -252,76 +252,76 @@
       "source": "./.apm/runtime/ecc-docs-mcp"
     },
     {
-      "name": "ecc-agent-operations",
+      "name": "agent-operations",
       "description": "Experimental ECC adaptation. Define or review operating controls for a deployed agent when setting access boundaries, runtime limits, ownership or incident recovery.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-agent-operations"
+      "source": "./.apm/skills/agent-operations"
     },
     {
-      "name": "ecc-agent-evaluation",
+      "name": "agent-evaluation",
       "description": "Experimental ECC adaptation. Design or review agent evaluations when changing a prompt, model, skill, tooling or permission boundary and comparing behaviour across versions.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-agent-evaluation"
+      "source": "./.apm/skills/agent-evaluation"
     },
     {
-      "name": "ecc-llm-cost-controls",
+      "name": "llm-cost-controls",
       "description": "Experimental ECC adaptation. Review an LLM pipeline when choosing model routes, retry budgets, cache policy or cost limits while preserving task quality.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-llm-cost-controls"
+      "source": "./.apm/skills/llm-cost-controls"
     },
     {
-      "name": "ecc-codebase-onboarding",
+      "name": "codebase-onboarding",
       "description": "Experimental ECC adaptation. Map an unfamiliar repository when joining a project, investigating a new subsystem or locating its build, test and delivery entry points.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-codebase-onboarding"
+      "source": "./.apm/skills/codebase-onboarding"
     },
     {
-      "name": "ecc-docs-governance",
+      "name": "docs-governance",
       "description": "Experimental ECC adaptation. Reconcile project documentation when multiple sources describe the same decisions, ownership, current status or operating procedures.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-docs-governance"
+      "source": "./.apm/skills/docs-governance"
     },
     {
-      "name": "ecc-delivery-evidence",
+      "name": "delivery-evidence",
       "description": "Experimental ECC adaptation. Review handoff or release evidence when a change has required checks, unresolved blockers or automated gates that need a clear disposition.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-delivery-evidence"
+      "source": "./.apm/skills/delivery-evidence"
     },
     {
-      "name": "ecc-canary-watch",
+      "name": "canary-watch",
       "description": "Experimental ECC adaptation. Observe a software canary when checking known service signals during a rollout or verifying a fix against a stable control.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-canary-watch"
+      "source": "./.apm/skills/canary-watch"
     },
     {
-      "name": "ecc-kubernetes-workload-review",
+      "name": "kubernetes-workload-review",
       "description": "Experimental ECC adaptation. Review Kubernetes workload manifests or rendered templates when changing probes, resources, rollout behaviour or workload identity.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-kubernetes-workload-review"
+      "source": "./.apm/skills/kubernetes-workload-review"
     },
     {
-      "name": "ecc-performance-benchmarking",
+      "name": "performance-benchmarking",
       "description": "Experimental ECC adaptation. Compare a performance change against a reproducible baseline when optimising throughput, latency, resource use or cost.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-performance-benchmarking"
+      "source": "./.apm/skills/performance-benchmarking"
     },
     {
-      "name": "ecc-data-throughput",
+      "name": "data-throughput",
       "description": "Experimental ECC adaptation. Diagnose lag or low throughput in a data pipeline when extraction, transfer, loading or transformation might be limiting freshness.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-data-throughput"
+      "source": "./.apm/skills/data-throughput"
     },
     {
-      "name": "ecc-redis-workload-review",
+      "name": "redis-workload-review",
       "description": "Experimental ECC adaptation. Review Redis usage when changing caching, counters or streams and checking expiration, eviction, atomicity or recovery.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-redis-workload-review"
+      "source": "./.apm/skills/redis-workload-review"
     },
     {
-      "name": "ecc-ml-promotion",
+      "name": "ml-promotion",
       "description": "Experimental ECC adaptation. Plan or review a production ML model change when improving offline metrics, setting promotion gates or designing monitoring and rollback.",
       "category": "Development",
-      "source": "./.apm/skills/ecc-ml-promotion"
+      "source": "./.apm/skills/ml-promotion"
     }
  ]
 }

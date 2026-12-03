@@ -1,0 +1,10 @@
+{
+  "name": "delivery-assurance",
+  "title": "Delivery Assurance Pack",
+  "description": "Understand unfamiliar repositories, maintain canonical documentation and record release evidence.",
+  "packages": [
+    "codebase-onboarding",
+    "docs-governance",
+    "delivery-evidence"
+  ]
+}

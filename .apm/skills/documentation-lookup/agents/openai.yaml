@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Lookup"
+  short_description: "Find the right primary documentation by version"
+  default_prompt: "Use $documentation-lookup for the requested workflow and report the evidence."

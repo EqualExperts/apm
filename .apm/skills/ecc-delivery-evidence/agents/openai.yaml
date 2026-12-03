@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Delivery Evidence"
-  short_description: "Check evidence before handoff"
-  default_prompt: "Use $ecc-delivery-evidence for the requested workflow and report the evidence."

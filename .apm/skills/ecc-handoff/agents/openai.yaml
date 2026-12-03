@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Session Handoff"
-  short_description: "Save or resume a project handoff"
-  default_prompt: "Use $ecc-handoff for the requested workflow and report the evidence."

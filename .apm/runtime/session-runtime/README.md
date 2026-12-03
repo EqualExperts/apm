@@ -1,0 +1,17 @@
+# Session Runtime
+
+An experimental project-scoped package for Claude Code, Codex, Copilot CLI, Cursor, Gemini CLI, Antigravity and OpenCode. Install it separately from the Engineering Stack to enable its runtime behaviour. The packages share no install-time dependency.
+
+| Component | Purpose |
+| --- | --- |
+| Session-start hook | Checks for a project-owned `.ecc/session.md` and announces its relative path. The Python helper reads the hook event and checks file metadata. It leaves the handoff and the rest of the project untouched. |
+| Session handoff prompt | Saves or resumes an explicitly selected workstream on targets with a prompt primitive. Use the [portable handoff skill](../../skills/handoff/SKILL.md) when the harness does not expose the prompt. |
+| Handoff instructions | Provide the project context policy when editing handoffs. Compile project context if required by the selected harness and inspect the resulting configuration. |
+| Delivery planner agent and plan prompt | Describe an ordered implementation and its verification and recovery steps on targets that support agents or commands. |
+| Build diagnostics agent | Investigates a reported build or type-check failure and reports the cause, minimal fix and verification evidence. |
+
+Install from the [pinned EE marketplace](../../../catalogue/stacks/engineering.md) with `apm install session-runtime@equal-experts-apm --target codex` or choose a target from the [stack compatibility table](../../../catalogue/stacks/engineering.md#harness-coverage). OpenCode installs the agents and commands for this package. Other targets install the hook where supported. Python 3 must be available as `python3` where the harness runs commands. The hook searches from the event's working directory to the nearest Git root and skips symlinked notes. Use a single hook deployment route per harness. Review generated settings before trusting hooks in the harness. If the consuming project's [APM executable policy](https://microsoft.github.io/apm/consumer/approve-executables/) parks the package, review the pending approval and rerun installation after approval.
+
+On Cursor and Antigravity, open a single Git project as the workspace. Start the CLI harness from the consuming Git project root. Antigravity launches the hook from `.agents/`, and the launcher resolves the helper from that directory. To check it in a disposable project, create `.ecc/session.md` with a synthetic handoff, start a fresh session and check for the path reminder. The note is user-managed project data. Removing the package through APM removes its owned deployment files and configuration. Keep or remove the handoff using the project's normal process.
+
+The Equal Experts APM maintainers maintain this adaptation. It draws on ECC v2.2.3's [session bootstrap](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/scripts/hooks/session-start-bootstrap.js), [save-session workflow](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/commands/save-session.md), [planning command](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/commands/plan.md), [planner agent](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/agents/planner.md) and [build diagnostics agent](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/agents/build-error-resolver.md). The [MIT notice](LICENSE.txt) accompanies the package.

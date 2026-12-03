@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Data Throughput"
-  short_description: "Find and verify pipeline bottlenecks"
-  default_prompt: "Use $ecc-data-throughput for the requested workflow and report the evidence."

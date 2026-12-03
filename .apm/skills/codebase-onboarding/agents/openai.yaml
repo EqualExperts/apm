@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codebase Onboarding"
+  short_description: "Map an unfamiliar repository"
+  default_prompt: "Use $codebase-onboarding for the requested workflow and report the evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kubernetes Workload Review"
+  short_description: "Review Kubernetes workload changes"
+  default_prompt: "Use $kubernetes-workload-review for the requested workflow and report the evidence."

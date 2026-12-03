@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Throughput"
+  short_description: "Find and verify pipeline bottlenecks"
+  default_prompt: "Use $data-throughput for the requested workflow and report the evidence."

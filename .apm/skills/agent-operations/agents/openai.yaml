@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Operations"
+  short_description: "Operate an agent workload"
+  default_prompt: "Use $agent-operations for the requested workflow and report the evidence."

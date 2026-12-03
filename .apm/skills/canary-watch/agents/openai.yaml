@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canary Watch"
+  short_description: "Measure a bounded canary window"
+  default_prompt: "Use $canary-watch for the requested workflow and report the evidence."

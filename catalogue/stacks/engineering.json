@@ -1,0 +1,19 @@
+{
+  "name": "engineering",
+  "title": "Engineering Stack",
+  "description": "Experimental ECC adaptations for engineering design, review, testing, delivery and project handoffs.",
+  "packages": [
+    "api-design",
+    "database-migrations",
+    "architecture-decision-records",
+    "frontend-a11y",
+    "docker-patterns",
+    "python-testing",
+    "handoff",
+    "deployment-patterns",
+    "e2e-testing",
+    "postgres-patterns",
+    "documentation-lookup",
+    "change-review"
+  ]
+}

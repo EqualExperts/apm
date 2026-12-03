@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Docker Patterns"
-  short_description: "Design and review Docker build and Compose workflows"
-  default_prompt: "Use $ecc-docker-patterns to guide the requested work and report the evidence."

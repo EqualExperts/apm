@@ -1,0 +1,4 @@
+interface:
+  display_name: "Database Migrations"
+  short_description: "Plan and verify staged database schema changes"
+  default_prompt: "Use $database-migrations to plan or review the migration, including checks and recovery."

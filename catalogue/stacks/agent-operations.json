@@ -1,0 +1,10 @@
+{
+  "name": "agent-operations",
+  "title": "Agent Operations Pack",
+  "description": "Operate agent workloads with measurable reliability, promotion criteria and cost limits.",
+  "packages": [
+    "agent-operations",
+    "agent-evaluation",
+    "llm-cost-controls"
+  ]
+}

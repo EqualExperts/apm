@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Testing"
+  short_description: "Design focused pytest cases and fixtures"
+  default_prompt: "Use $python-testing to guide the requested work and report the evidence."

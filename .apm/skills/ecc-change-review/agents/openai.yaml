@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Change Review"
-  short_description: "Review a change for defects and regressions"
-  default_prompt: "Use $ecc-change-review for the requested workflow and report the evidence."

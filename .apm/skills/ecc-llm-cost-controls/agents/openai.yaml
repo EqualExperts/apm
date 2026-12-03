@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC LLM Cost Controls"
-  short_description: "Set LLM routing and spend limits"
-  default_prompt: "Use $ecc-llm-cost-controls for the requested workflow and report the evidence."
