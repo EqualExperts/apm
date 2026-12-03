@@ -1,0 +1,10 @@
+{
+  "name": "ecc-agent-operations",
+  "title": "ECC Agent Operations Pack",
+  "description": "Operate agent workloads with measurable reliability, promotion criteria and cost limits.",
+  "packages": [
+    "ecc-agent-operations",
+    "ecc-agent-evaluation",
+    "ecc-llm-cost-controls"
+  ]
+}

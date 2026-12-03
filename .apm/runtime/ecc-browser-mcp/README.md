@@ -1,0 +1,7 @@
+# ECC Browser MCP
+
+An experimental opt-in package for browser testing with [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/chrome-devtools-mcp-v1.10.1). Its pin follows [ECC v2.2.3's Codex MCP definition](https://github.com/affaan-m/ECC/blob/c05b2d6614f62f6db0047669aa4eefb223d478f9/.mcp.json). The EE manifest requests an isolated Chrome profile and disables usage statistics and CrUX requests.
+
+Register the [pinned EE marketplace](../../../catalogue/stacks/ecc-engineering.md), then install with `apm install ecc-browser-mcp@equal-experts-apm --target codex` or choose a target from the [stack compatibility table](../../../catalogue/stacks/ecc-engineering.md#harness-coverage). Review the generated MCP configuration and enable the server through the relevant harness trust controls. It needs an available Chrome installation, npm registry access on first server launch, and Node.js matching the pinned server's requirement (20.19+, 22.12+ or 23+ within the supported ranges). Use test browser sessions and authorised sites. The server can capture page content and network data available to the browser.
+
+Use `apm mcp list` to inspect the deployed entry. Use the harness's normal MCP controls to disable it, or uninstall the APM package to remove its managed configuration. Equal Experts APM maintainers own this package's configuration. Upstream ECC attribution is retained in [LICENSE.txt](LICENSE.txt).

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC Deployment Patterns"
+  short_description: "Plan a measured rollout and recovery"
+  default_prompt: "Use $ecc-deployment-patterns for the requested workflow and report the evidence."

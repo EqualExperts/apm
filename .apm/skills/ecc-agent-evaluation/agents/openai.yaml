@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC Agent Evaluation"
+  short_description: "Design repeatable agent evaluations"
+  default_prompt: "Use $ecc-agent-evaluation for the requested workflow and report the evidence."

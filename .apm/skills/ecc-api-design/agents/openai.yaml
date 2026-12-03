@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC API Design"
+  short_description: "Design and review compatible REST API contracts"
+  default_prompt: "Use $ecc-api-design to design or review the REST contract and identify compatibility checks."

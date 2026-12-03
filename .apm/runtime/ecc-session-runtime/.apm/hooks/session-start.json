@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c 'from pathlib import Path\nfrom runpy import run_path\nimport sys\n\nscript = Path(sys.argv[1])\nif script.parts[0] == \".agents\" and Path.cwd().name == \".agents\":\n    script = script.relative_to(\".agents\")\nrun_path(str(script), run_name=\"__main__\")' \"${PLUGIN_ROOT}/scripts/session_start.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

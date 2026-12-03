@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECC End-to-End Testing"
+  short_description: "Test a critical journey across system boundaries"
+  default_prompt: "Use $ecc-e2e-testing for the requested workflow and report the evidence."
