@@ -1,0 +1,5 @@
+name: session-runtime
+version: 0.2.0
+description: Experimental session-start hook, handoff workflow and build diagnostics agent.
+author: Equal Experts APM maintainers
+targets: [claude, codex, copilot, cursor, gemini, antigravity, opencode]

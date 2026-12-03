@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Architecture Decision Records"
-  short_description: "Capture architecture choices and their trade-offs"
-  default_prompt: "Use $ecc-architecture-decision-records to guide the requested work and report the evidence."

@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Documentation Governance"
-  short_description: "Maintain canonical project docs"
-  default_prompt: "Use $ecc-docs-governance for the requested workflow and report the evidence."

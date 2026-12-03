@@ -10,15 +10,15 @@ The [SPDD Stack](stacks/spdd.md) combines five Structured Prompt-Driven Developm
 
 The [Jira BDD Delivery Stack](stacks/jira-bdd.md) includes that skill with testing, debugging, verification and [Parallel Stage Orchestration](../.apm/skills/parallel-stage-orchestration/SKILL.md). The SPDD Stack selects the same orchestration skill. Parent/child execution is conditional on actual platform capabilities and permissions, with sequential fallback.
 
-The [ECC Engineering Stack](stacks/ecc-engineering.md) groups 12 experimental ECC skills for design, review, testing, delivery and project handoffs.
+The [Engineering Stack](stacks/engineering.md) groups 12 experimental skills adapted from ECC for design, review, testing, delivery and project handoffs.
 
-The [ECC Session Runtime](../.apm/runtime/ecc-session-runtime/README.md), [ECC Browser MCP](../.apm/runtime/ecc-browser-mcp/README.md) and [ECC Docs MCP](../.apm/runtime/ecc-docs-mcp/README.md) are separate opt-in packages for session handoffs, browser testing and public documentation lookup.
+The [Session Runtime](../.apm/runtime/session-runtime/README.md), [ECC Browser MCP](../.apm/runtime/ecc-browser-mcp/README.md) and [ECC Docs MCP](../.apm/runtime/ecc-docs-mcp/README.md) are separate opt-in packages for session handoffs, browser testing and public documentation lookup.
 
-## ECC enterprise packs
+## Enterprise packs
 
-- [ECC Agent Operations Pack](stacks/ecc-agent-operations.md). Operate agent workloads with measurable reliability, promotion criteria and cost limits.
-- [ECC Delivery Assurance Pack](stacks/ecc-delivery-assurance.md). Understand unfamiliar repositories, maintain canonical documentation and record release evidence.
-- [ECC Platform Reliability Pack](stacks/ecc-platform-reliability.md). Review Kubernetes workloads, observe canaries and verify performance improvements.
-- [ECC Data and ML Pack](stacks/ecc-data-ml.md). Improve data throughput, review Redis behaviour and promote production models with evidence.
+- [Agent Operations Pack](stacks/agent-operations.md). Operate agent workloads with measurable reliability, promotion criteria and cost limits.
+- [Delivery Assurance Pack](stacks/delivery-assurance.md). Understand unfamiliar repositories, maintain canonical documentation and record release evidence.
+- [Platform Reliability Pack](stacks/platform-reliability.md). Review Kubernetes workloads, observe canaries and verify performance improvements.
+- [Data and ML Pack](stacks/data-ml.md). Improve data throughput, review Redis behaviour and promote production models with evidence.
 
 See the [ECC adoption map](ecc-adoption.md) for upstream module coverage.

@@ -1,0 +1,10 @@
+{
+  "name": "data-ml",
+  "title": "Data and ML Pack",
+  "description": "Improve data throughput, review Redis behaviour and promote production models with evidence.",
+  "packages": [
+    "data-throughput",
+    "redis-workload-review",
+    "ml-promotion"
+  ]
+}

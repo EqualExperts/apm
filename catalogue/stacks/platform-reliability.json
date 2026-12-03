@@ -1,0 +1,10 @@
+{
+  "name": "platform-reliability",
+  "title": "Platform Reliability Pack",
+  "description": "Review Kubernetes workloads, observe canaries and verify performance improvements.",
+  "packages": [
+    "canary-watch",
+    "kubernetes-workload-review",
+    "performance-benchmarking"
+  ]
+}

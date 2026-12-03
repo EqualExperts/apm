@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Codebase Onboarding"
-  short_description: "Map an unfamiliar repository"
-  default_prompt: "Use $ecc-codebase-onboarding for the requested workflow and report the evidence."

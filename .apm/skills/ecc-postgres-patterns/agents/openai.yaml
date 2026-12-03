@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC PostgreSQL Query Design"
-  short_description: "Review PostgreSQL queries and index trade-offs"
-  default_prompt: "Use $ecc-postgres-patterns for the requested workflow and report the evidence."

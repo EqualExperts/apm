@@ -1,4 +1,0 @@
-interface:
-  display_name: "ECC Web Accessibility"
-  short_description: "Review accessible web forms and controls"
-  default_prompt: "Use $ecc-frontend-a11y to guide the requested work and report the evidence."

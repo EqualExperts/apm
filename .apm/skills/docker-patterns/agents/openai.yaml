@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docker Patterns"
+  short_description: "Design and review Docker build and Compose workflows"
+  default_prompt: "Use $docker-patterns to guide the requested work and report the evidence."

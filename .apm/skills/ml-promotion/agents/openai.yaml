@@ -1,0 +1,4 @@
+interface:
+  display_name: "ML Model Promotion"
+  short_description: "Plan model evaluation and promotion"
+  default_prompt: "Use $ml-promotion for the requested workflow and report the evidence."

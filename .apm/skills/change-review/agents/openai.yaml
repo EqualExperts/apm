@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Review"
+  short_description: "Review a change for defects and regressions"
+  default_prompt: "Use $change-review for the requested workflow and report the evidence."
